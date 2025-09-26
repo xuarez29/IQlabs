@@ -1,0 +1,30 @@
+# General
+.DS_Store
+.env
+.env.*
+*.log
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/*.pyc
+**/.DS_Store
+
+# Node
+node_modules/
+.next/
+out/
+yarn.lock
+package-lock.json
+# Dejamos de ignorar pnpm-lock.yaml (sí queremos versionarlo)
+
+# Python
+venv/
+.envrc
+.poetry/
+.mypy_cache/
+
+# Playwright/Chromium artifacts
+**/playwright-report/
+**/test-results/
+**/tmp/
